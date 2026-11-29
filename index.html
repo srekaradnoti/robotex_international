@@ -29,7 +29,7 @@
 
     .news-photo-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
       margin-top: 26px;
     }
@@ -46,6 +46,18 @@
       object-position: center;
     }
 
+    .news-photo-grid figure {
+      min-width: 0;
+      margin: 0;
+    }
+
+    .news-photo-grid figcaption {
+      margin-top: 8px;
+      color: #afc2d2;
+      font-size: 0.82rem;
+      line-height: 1.45;
+    }
+
     .news-gallery-caption {
       margin-top: 12px;
       font-size: 0.85rem;
@@ -54,6 +66,7 @@
 
     @media (max-width: 520px) {
       .news-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
       }
 
@@ -252,43 +265,41 @@
     </div>
 
 
-    <!-- INCHEONI BESZÁMOLÓ -->
+    <!-- INCHEONI BESZÁMOLÓ · 2026. NOVEMBER 29. -->
     <article class="info-card news-entry">
 
       <div class="news-date">
-        <span>28</span>
+        <span>29</span>
         <small>NOV · 2026</small>
       </div>
 
       <div class="news-copy">
 
         <p class="eyebrow">
-          INCHEON · MEGÉRKEZTÜNK
+          INCHEON · VERSENYNAPOK
         </p>
 
         <h3>
-          Megérkeztünk! Holnap jöhet a kihívás!
+          ZAJLIK AZ ÉLET! – INCHEONBAN NINCS UNALOM 🇰🇷
         </h3>
 
         <p>
-          A RADNÓTI VONAL-ON csapata megérkezett Dél-Koreába,
-          elfoglaltuk a szállásunkat, és már birtokba vettük
-          a Robotex International helyszínét is!
+          Azt hittük, a drónversenyen majd a repülés lesz a legnagyobb kihívás. Nos, egyelőre a pálya és a versenyszervezés is gondoskodik az izgalmakról. 😅
         </p>
 
         <p>
-          Az első benyomások izgalmasak: nemzetközi csapatok,
-          rengeteg robot és technológiai újdonság vár ránk.
-          A drónverseny pályájával azonban akadnak még teendők:
-          a jelenlegi kialakítás nem megfelelő, ezért a szervezők
-          holnapra újraépítik.
+          A pálya továbbra sem az igazi, egy napra a tervezettnél jóval több csapat jutott, és ahogy közelednek az éles futamok, a versenyhangulat is egyre feszültebb. Mondjuk úgy: a robotok mellett az emberi idegrendszer is komoly terhelést kap!
         </p>
 
         <p>
-          Így a mai napot felfedezéssel, ismerkedéssel
-          és egy kis kikapcsolódással töltjük.
-          Holnap pedig jöhet a nagy kihívás!
+          De azért nem csak a nehézségekről szól Incheon. A kaja szuper, rengeteg érdekes robotot és megoldást láthatunk, és már tegnap megszületett az első magyar első helyezés is a versenyen! 🇭🇺
         </p>
+
+        <p>
+          Mi pedig gyűjtjük a tapasztalatokat, figyelünk, tanulunk, és készülünk a saját megmérettetésünkre.
+        </p>
+
+        <p><strong>Egy biztos: itt aztán tényleg zajlik az élet!</strong></p>
 
       </div>
 
@@ -296,36 +307,81 @@
       <!-- HELYSZÍNI FOTÓK -->
       <div class="news-photo-grid">
 
-        <img
-          src="assets/images/IMG_20261127_120337.jpg"
-          alt="A magyar csapat a Robotex International helyszínén, magyar zászlókkal"
-          loading="lazy"
-        >
+        <figure>
+          <img src="assets/images/1129/a fejlesztett pálya.jpg" alt="A Robotex drónversenyének hálóval körülvett pályája" loading="lazy">
+          <figcaption>A pálya, amely körül most a legtöbb kérdés forog.</figcaption>
+        </figure>
 
-        <img
-          src="assets/images/IMG-20261128-WA0005.jpg"
-          alt="A RADNÓTI VONAL-ON csapata Incheonban"
-          loading="lazy"
-        >
+        <figure>
+          <img src="assets/images/1129/a csapat.jpg" alt="A RADNÓTI VONAL-ON csapat tagjai a Robotex robotikai fesztiválján" loading="lazy">
+          <figcaption>Helyszíni benyomások a Robotex robotikai fesztiváljáról.</figcaption>
+        </figure>
 
-        <img
-          src="assets/images/IMG_20261128_095016.jpg"
-          alt="Robotikai kiállítás és bemutató a Robotexen"
-          loading="lazy"
-        >
+        <figure>
+          <img src="assets/images/1129/minden lehetőséget kihasználunk.jpg" alt="Csapattag a versenypálya vonalát igazítja" loading="lazy">
+          <figcaption>Minden lehetőséget kihasználunk a felkészülésre.</figcaption>
+        </figure>
 
-        <img
-          src="assets/images/IMG_20261128_091432.jpg"
-          alt="A Robotex drónversenyének pályája"
-          loading="lazy"
-        >
+        <figure>
+          <img src="assets/images/1129/IMG_20261129_091149.jpg" alt="Csapattagok a Robotex International feliratánál" loading="lazy">
+          <figcaption>A verseny helyszínén, a Robotex feliratánál.</figcaption>
+        </figure>
 
+        <figure>
+          <img src="assets/images/1129/szobai készülődés.jpg" alt="A csapat a szálláson, laptopok mellett készülődik" loading="lazy">
+          <figcaption>A felkészülés a szálláson is folytatódik.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/images/1129/nagyban dolgoznak.jpg" alt="Csapattagok számítógépen dolgoznak a drón mellett" loading="lazy">
+          <figcaption>Egyeztetés és programozás a drón mellett.</figcaption>
+        </figure>
       </div>
 
       <p class="news-gallery-caption">
         Robotex International 2026 · Incheon, Dél-Korea
       </p>
 
+    </article>
+
+    <!-- KORÁBBI BESZÁMOLÓ · 2026. NOVEMBER 28. -->
+    <article class="info-card news-entry">
+      <div class="news-date"><span>28</span><small>NOV · 2026</small></div>
+      <div class="news-copy">
+        <p class="eyebrow">INCHEON · MEGÉRKEZTÜNK</p>
+        <h3>Megérkeztünk! Holnap jöhet a kihívás!</h3>
+        <p>A RADNÓTI VONAL-ON csapata megérkezett Dél-Koreába, elfoglaltuk a szállásunkat, és már birtokba vettük a Robotex International helyszínét is!</p>
+        <p>Az első benyomások izgalmasak: nemzetközi csapatok, rengeteg robot és technológiai újdonság vár ránk. A drónverseny pályájával azonban akadnak még teendők: a jelenlegi kialakítás nem megfelelő, ezért a szervezők holnapra újraépítik.</p>
+        <p>Így a mai napot felfedezéssel, ismerkedéssel és egy kis kikapcsolódással töltjük. Holnap pedig jöhet a nagy kihívás!</p>
+      </div>
+      <div class="news-photo-grid">
+        <figure>
+          <img src="assets/images/csapat-del-korea-erkezes.jpg" alt="A csapat megérkezett Dél-Koreába" loading="lazy">
+          <figcaption>Megérkeztünk Dél-Koreába.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/csapat-incheon-felirat-elott.jpg" alt="A csapat öt tagja Incheonban" loading="lazy">
+          <figcaption>Öten Incheonban, az első közös fotónkon.</figcaption>
+        </figure>
+      </div>
+      <p class="news-gallery-caption">Robotex International 2026 · Incheon, Dél-Korea</p>
+    </article>
+
+    <!-- KORÁBBI BESZÁMOLÓ · 2026. NOVEMBER 27. -->
+    <article class="info-card news-entry">
+      <div class="news-date"><span>27</span><small>NOV · 2026</small></div>
+      <div class="news-copy">
+        <p class="eyebrow">DÉL-KOREA · ÉRKEZÉS</p>
+        <h3>Megérkeztünk. Holnap kezdődik a verseny.</h3>
+        <p>A RADNÓTI VONAL-ON csapata megérkezett Dél-Koreába. Holnap rajtol a Robotex International 2026 versenye; innen hozzuk majd a friss híreket és élményeket.</p>
+        <a class="site-link" href="felkeszules.html">Így készültünk fel ↗</a>
+      </div>
+      <div class="news-photo-grid">
+        <figure>
+          <img src="assets/images/csapat-del-korea-erkezes.jpg" alt="A csapat Dél-Koreába érkezett" loading="lazy">
+          <figcaption>Az út végén megérkeztünk Dél-Koreába.</figcaption>
+        </figure>
+      </div>
     </article>
 
   </section>
