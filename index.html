@@ -46,6 +46,67 @@
       object-position: center;
     }
 
+    .news-photo-grid img.crop-from-top {
+      object-position: center bottom;
+    }
+
+    .news-photo-grid img.award-poster {
+      aspect-ratio: auto;
+      object-fit: contain;
+      background: #fff;
+    }
+
+    .news-photo-grid .result-cover-figure {
+      grid-column: 1 / -1;
+    }
+
+    .news-photo-grid img.result-cover-image {
+      aspect-ratio: auto;
+      object-fit: contain;
+      background: #100b10;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .news-copy-float::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+
+    .news-float-photo {
+      float: right;
+      width: 36%;
+      max-width: 360px;
+      margin: 4px 0 16px 24px;
+    }
+
+    .news-float-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .news-float-photo figcaption,
+    .news-result-banner figcaption {
+      margin-top: 8px;
+      color: #afc2d2;
+      font-size: 0.82rem;
+      line-height: 1.45;
+    }
+
+    .news-result-banner {
+      margin: 0 0 24px;
+    }
+
+    .news-result-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
     .news-photo-grid figure {
       min-width: 0;
       margin: 0;
@@ -72,6 +133,20 @@
 
       .news-photo-grid img {
         border-radius: 6px;
+      }
+
+      .news-float-photo {
+        width: 42%;
+        margin-left: 14px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .news-float-photo {
+        float: none;
+        width: 100%;
+        max-width: none;
+        margin: 0 0 16px;
       }
     }
   </style>
@@ -265,83 +340,176 @@
     </div>
 
 
-    <!-- INCHEONI BESZÁMOLÓ · 2026. NOVEMBER 29. -->
+    <!-- A RADNÓTI VONAL-ON VERSENYNAPJA · 2026. NOVEMBER 29. -->
+    <article class="info-card news-entry">
+      <div class="news-date"><span>29</span><small>NOV · 2026</small></div>
+      <div class="news-copy news-copy-float">
+        <figure class="news-float-photo">
+          <img src="assets/images/1129_verseny/a merkozes.jpg" alt="A Radnóti VonalOn csapattagja a verseny drónpályájánál" loading="lazy">
+          <figcaption>A Drone Race Open futamánál.</figcaption>
+        </figure>
+        <p class="eyebrow">INCHEON · DRONE RACE OPEN</p>
+        <h3>Véget ért a világbajnokság – megosztott 12. hely</h3>
+        <p>Vasárnap a RADNÓTI VONAL-ON is pályára állt a Robotex International világdöntőjén. A Drone Race Open versenyszámban 42 csapat között megosztott 12. helyen végeztünk.</p>
+        <p>A futam során a drónunk három kapun jutott át. A negyediknél elvesztette a vonalat, így ott véget ért a menetünk. Nem úgy sikerült minden, ahogy szerettük volna, de a világdöntőn szerzett tapasztalatot és azt, hogy a saját fejlesztésű megoldásunk három kapun át működött, magunkkal visszük.</p>
+        <p>A vasárnapi napon a Dirty Blocks 5. helyen végzett Folkrace Openben. Eigner Bendegúz és a LineBreaker LEGO vonalkövetés Openben világbajnoki címet szerzett. Gratulálunk nekik és minden magyar csapatnak a versenyhez!</p>
+        <p><a class="site-link" href="assets/images/1129_verseny/Robotex-certificates-1.pdf" target="_blank" rel="noopener noreferrer">A csapat részvételi oklevelének megnyitása (PDF) ↗</a></p>
+      </div>
+      <figure class="news-result-banner">
+        <img src="assets/images/1129_verseny/eredmeny.png" alt="A Radnóti VonalOn megosztott 12. helye a Drone Aviation Open versenyszámban" loading="lazy">
+        <figcaption>Megosztott 12. hely a 42 induló csapat között.</figcaption>
+      </figure>
+      <div class="news-photo-grid">
+        <figure>
+          <img src="assets/images/1129_verseny/2003ban itt meg tenger volt.jpg" alt="Songdo esti látképe Incheonban" loading="lazy">
+          <figcaption>Songdo esti fényei.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129_verseny/az elet a verseny utan is megy tovabb.jpg" alt="Hagyományos koreai építészet esti fényekben" loading="lazy">
+          <figcaption>Incheon a verseny után is tartogatott látnivalókat.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129_verseny/boldog kovek.jpg" alt="Pihenő egy esti városi sétán Incheonban" loading="lazy">
+          <figcaption>Egy nyugodtabb pillanat a városi forgatagban.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129_verseny/a team.jpg" alt="A Robotex versenyhelyszíne és a résztvevők" loading="lazy">
+          <figcaption>A nemzetközi verseny forgataga.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129_verseny/dolgoznak.jpg" alt="Csapattagok robotprogramozás közben a Robotexen" loading="lazy">
+          <figcaption>Munka és egyeztetés a helyszínen.</figcaption>
+        </figure>
+        <figure>
+          <img class="award-poster" src="assets/images/1129_verseny/magyar_gyozelem.jpg" alt="Eigner Bendegúz és a LineBreaker, világbajnok LEGO vonalkövetés Open kategóriában" loading="lazy">
+          <figcaption>Eigner Bendegúz és a LineBreaker világbajnoki címe.</figcaption>
+        </figure>
+      </div>
+      <p class="news-gallery-caption">Robotex International világdöntő · Incheon, Dél-Korea · 2026</p>
+    </article>
+
+    <!-- KORÁBBI INCHEONI BESZÁMOLÓ · 2026. NOVEMBER 29. -->
+    <article class="info-card news-entry">
+      <div class="news-date"><span>29</span><small>NOV · 2026</small></div>
+      <div class="news-copy">
+        <p class="eyebrow">INCHEON · VERSENYNAPOK</p>
+        <h3>ZAJLIK AZ ÉLET! – INCHEONBAN NINCS UNALOM 🇰🇷</h3>
+        <p>Azt hittük, a drónversenyen majd a repülés lesz a legnagyobb kihívás. Nos, egyelőre a pálya és a versenyszervezés is gondoskodik az izgalmakról. 😅</p>
+        <p>A pálya továbbra sem az igazi, egy napra a tervezettnél jóval több csapat jutott, és ahogy közelednek az éles futamok, a versenyhangulat is egyre feszültebb. Mondjuk úgy: a robotok mellett az emberi idegrendszer is komoly terhelést kap!</p>
+        <p>De azért nem csak a nehézségekről szól Incheon. A kaja szuper, rengeteg érdekes robotot és megoldást láthatunk, és már tegnap megszületett az első magyar első helyezés is a versenyen! 🇭🇺</p>
+        <p>Mi pedig gyűjtjük a tapasztalatokat, figyelünk, tanulunk, és készülünk a saját megmérettetésünkre.</p>
+        <p><strong>Egy biztos: itt aztán tényleg zajlik az élet!</strong></p>
+      </div>
+      <div class="news-photo-grid">
+        <figure>
+          <img src="assets/images/1129/a fejlesztett pálya.jpg" alt="A Robotex drónversenyének hálóval körülvett pályája" loading="lazy">
+          <figcaption>A pálya, amely körül most a legtöbb kérdés forog.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129/a csapat.jpg" alt="A RADNÓTI VONAL-ON csapat tagjai a Robotex robotikai fesztiválján" loading="lazy">
+          <figcaption>Helyszíni benyomások a Robotex robotikai fesztiváljáról.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129/minden lehetőséget kihasználunk.jpg" alt="Csapattag a versenypálya vonalát igazítja" loading="lazy">
+          <figcaption>Minden lehetőséget kihasználunk a felkészülésre.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129/IMG_20261129_091149.jpg" alt="Csapattagok a Robotex International feliratánál" loading="lazy">
+          <figcaption>A verseny helyszínén, a Robotex feliratánál.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129/szobai készülődés.jpg" alt="A csapat a szálláson, laptopok mellett készülődik" loading="lazy">
+          <figcaption>A felkészülés a szálláson is folytatódik.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/1129/nagyban dolgoznak.jpg" alt="Csapattagok számítógépen dolgoznak a drón mellett" loading="lazy">
+          <figcaption>Egyeztetés és programozás a drón mellett.</figcaption>
+        </figure>
+      </div>
+      <p class="news-gallery-caption">Robotex International 2026 · Incheon, Dél-Korea</p>
+    </article>
+
+    <!-- A ROBOTEX ELSŐ VERSENYNAPJA · 2026. NOVEMBER 28. -->
     <article class="info-card news-entry">
 
       <div class="news-date">
-        <span>29</span>
+        <span>28</span>
         <small>NOV · 2026</small>
       </div>
 
       <div class="news-copy">
 
         <p class="eyebrow">
-          INCHEON · VERSENYNAPOK
+          INCHEON · ELSŐ VERSENYNAP
         </p>
 
-        <h3>
-          ZAJLIK AZ ÉLET! – INCHEONBAN NINCS UNALOM 🇰🇷
-        </h3>
+        <h3>Lezárult a Robotex világdöntőjének első napja 🇭🇺</h3>
 
         <p>
-          Azt hittük, a drónversenyen majd a repülés lesz a legnagyobb kihívás. Nos, egyelőre a pálya és a versenyszervezés is gondoskodik az izgalmakról. 😅
+          Szombaton nyolc magyar csapat lépett pályára Incheonban. Erős nemzetközi mezőny, szoros futamok és sok izgalmas robotikai megoldás várt ránk.
         </p>
 
         <p>
-          A pálya továbbra sem az igazi, egy napra a tervezettnél jóval több csapat jutott, és ahogy közelednek az éles futamok, a versenyhangulat is egyre feszültebb. Mondjuk úgy: a robotok mellett az emberi idegrendszer is komoly terhelést kap!
+          Mi figyeltük a versenyeket, tapasztalatokat gyűjtöttünk, és készültünk a másnapi Drone Race-re. Közben a magyar csapatok eredményeinek is együtt örültünk.
         </p>
 
         <p>
-          De azért nem csak a nehézségekről szól Incheon. A kaja szuper, rengeteg érdekes robotot és megoldást láthatunk, és már tegnap megszületett az első magyar első helyezés is a versenyen! 🇭🇺
+          Az első napon a Pörgönc 30. lett LEGO Sumo U14-ben. A 3 kg-os LEGO Sumo mezőnyben a Zazu a 18., a Storms Yokozuna a 25., a Jendraszumo a 36. helyen végzett. LEGO vonalkövetés U14-ben a Baymax a 36., U19-ben a Kerozin a 17. helyet szerezte meg; a Kando is rajthoz állt.
         </p>
 
         <p>
-          Mi pedig gyűjtjük a tapasztalatokat, figyelünk, tanulunk, és készülünk a saját megmérettetésünkre.
+          A Csillagtörő LEGO Sumo U19-ben világbajnoki címet szerzett. Gratulálunk minden magyar versenyzőnek – vasárnap mi következtünk!
         </p>
-
-        <p><strong>Egy biztos: itt aztán tényleg zajlik az élet!</strong></p>
-
       </div>
 
-
-      <!-- HELYSZÍNI FOTÓK -->
       <div class="news-photo-grid">
-
         <figure>
-          <img src="assets/images/1129/a fejlesztett pálya.jpg" alt="A Robotex drónversenyének hálóval körülvett pályája" loading="lazy">
-          <figcaption>A pálya, amely körül most a legtöbb kérdés forog.</figcaption>
+          <img src="assets/images/1129_verseny/teljes_csapat.jpg" alt="A Robotexen részt vevő magyar csapatok közös képe" loading="lazy">
+          <figcaption>A magyar csapatok együtt Incheonban.</figcaption>
         </figure>
-
         <figure>
-          <img src="assets/images/1129/a csapat.jpg" alt="A RADNÓTI VONAL-ON csapat tagjai a Robotex robotikai fesztiválján" loading="lazy">
-          <figcaption>Helyszíni benyomások a Robotex robotikai fesztiváljáról.</figcaption>
+          <img src="assets/images/1129_verseny/a team.jpg" alt="A csapat a Robotex versenyhelyszínén" loading="lazy">
+          <figcaption>Verseny közben is jutott idő közös pillanatokra.</figcaption>
         </figure>
-
         <figure>
-          <img src="assets/images/1129/minden lehetőséget kihasználunk.jpg" alt="Csapattag a versenypálya vonalát igazítja" loading="lazy">
-          <figcaption>Minden lehetőséget kihasználunk a felkészülésre.</figcaption>
+          <img src="assets/images/1129_verseny/szakmai konzultacio.jpg" alt="Résztvevők szakmai eszmecserén a verseny helyszínén" loading="lazy">
+          <figcaption>Ötletek és tapasztalatok a nemzetközi mezőnyből.</figcaption>
         </figure>
-
         <figure>
-          <img src="assets/images/1129/IMG_20261129_091149.jpg" alt="Csapattagok a Robotex International feliratánál" loading="lazy">
-          <figcaption>A verseny helyszínén, a Robotex feliratánál.</figcaption>
+          <img src="assets/images/1129_verseny/dolgoznak.jpg" alt="Csapattagok a robotikai versenyen dolgoznak" loading="lazy">
+          <figcaption>A versenyen a munka és a tanulás is folytatódott.</figcaption>
         </figure>
-
         <figure>
-          <img src="assets/images/1129/szobai készülődés.jpg" alt="A csapat a szálláson, laptopok mellett készülődik" loading="lazy">
-          <figcaption>A felkészülés a szálláson is folytatódik.</figcaption>
-        </figure>
-
-        <figure>
-          <img src="assets/images/1129/nagyban dolgoznak.jpg" alt="Csapattagok számítógépen dolgoznak a drón mellett" loading="lazy">
-          <figcaption>Egyeztetés és programozás a drón mellett.</figcaption>
+          <img class="award-poster" src="assets/images/1129_verseny/magyar_gyozelem_2.jpg" alt="A Csillagtörő csapata, a Robotex International LEGO Sumo U19 világbajnoka" loading="lazy">
+          <figcaption>A Csillagtörő világbajnoki címe LEGO Sumo U19-ben.</figcaption>
         </figure>
       </div>
 
       <p class="news-gallery-caption">
-        Robotex International 2026 · Incheon, Dél-Korea
+        Robotex International világdöntő · Incheon, Dél-Korea
       </p>
 
+    </article>
+
+    <!-- SZÖULI KIRÁNDULÁS · 2026. NOVEMBER 28. -->
+    <article class="info-card news-entry">
+      <div class="news-date"><span>28</span><small>NOV · 2026</small></div>
+      <div class="news-copy">
+        <p class="eyebrow">SZÖUL · KIRÁNDULÁS</p>
+        <h3>Nov. 28. kirándulás</h3>
+        <p>Versenynap előtt bejártuk Szöult: megnéztük a Gyeongbokgung-palotát, ettünk rament, és felsétáltunk az N Seoul Tower tövéhez.</p>
+      </div>
+      <div class="news-photo-grid">
+        <img src="assets/images/1128_kirandulas/IMG_20261128_125159.jpg" alt="Látogatás a Gyeongbokgung-palotánál" loading="lazy">
+        <img src="assets/images/1128_kirandulas/IMG_20261128_130325.jpg" alt="A csapat a palota hagyományos kapuja előtt" loading="lazy">
+        <img src="assets/images/1128_kirandulas/IMG_20261128_132842.jpg" alt="Részlet a palota épületeiből" loading="lazy">
+        <img src="assets/images/1128_kirandulas/IMG_20261128_162619.jpg" alt="Kirándulás az N Seoul Tower környékén" loading="lazy">
+        <img src="assets/images/1128_kirandulas/IMG_20261128_182106.jpg" alt="A csapat esti étkezése Szöulban" loading="lazy">
+        <img src="assets/images/1128_kirandulas/IMG_20261128_182616.jpg" alt="Ramen vacsora Szöulban" loading="lazy">
+        <img src="assets/images/1128_kirandulas/IMG-20261128-WA0014.jpg" alt="Pillanat a szöuli kirándulásról" loading="lazy">
+        <img class="crop-from-top" src="assets/images/1128_kirandulas/kisérők.jpg" alt="A kísérők a kirándulás során" loading="lazy">
+        <img src="assets/images/1128_kirandulas/samu a teamester.jpg" alt="Samu teát készít a kiránduláson" loading="lazy">
+      </div>
     </article>
 
     <!-- KORÁBBI BESZÁMOLÓ · 2026. NOVEMBER 28. -->
@@ -356,12 +524,12 @@
       </div>
       <div class="news-photo-grid">
         <figure>
-          <img src="assets/images/IMG_20261128_091432.jpg" alt="A pálya, melynek nagyon nem így kéne kinéznie" loading="lazy">
-          <figcaption>A pálya, melynek nagyon nem így kéne kinéznie.</figcaption>
+          <img src="assets/images/csapat-del-korea-erkezes.jpg" alt="A csapat megérkezett Dél-Koreába" loading="lazy">
+          <figcaption>Megérkeztünk Dél-Koreába.</figcaption>
         </figure>
         <figure>
-          <img src="assets/images/IMG-20261128-WA0005.jpg" alt="A csapat" loading="lazy">
-          <figcaption>Kötelező csapatfotó.</figcaption>
+          <img src="assets/images/csapat-incheon-felirat-elott.jpg" alt="A csapat öt tagja Incheonban" loading="lazy">
+          <figcaption>Öten Incheonban, az első közös fotónkon.</figcaption>
         </figure>
       </div>
       <p class="news-gallery-caption">Robotex International 2026 · Incheon, Dél-Korea</p>
